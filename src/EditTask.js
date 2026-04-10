@@ -1,4 +1,16 @@
+import React from "react";
 
 export default function EditTask() {
-  return <h2>Edit Task Page</h2>;
+  return (
+    <div>
+      <h2>Edit Task</h2>
+      <input placeholder="Title" />
+      <input placeholder="Description" />
+      <select>
+        <option>Pending</option>
+        <option>Completed</option>
+      </select>
+      <button>Update</button>
+    </div>
+  );
 }
